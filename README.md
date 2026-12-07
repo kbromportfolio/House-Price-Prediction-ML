@@ -93,4 +93,10 @@ Cleaning rules:
 - Cap continuous feature outliers using 1.5 * IQR bounds.
 - Preserve `SalePrice` and identifier columns without outlier transformations.
 
+# PM04: Exploratory Data Analysis
+
+Run `notebooks/03_exploratory_analysis.ipynb` after PM03 to explore the cleaned dataset. It creates charts in `reports/figures/` for the sale-price distribution, numeric correlations, living-area/price relationship, price by quality, and neighborhood median prices.
+
+The notebook reports descriptive statistics and highlights associations only; it does not treat correlations as causal or use the analysis to make model-selection decisions.
+
 
