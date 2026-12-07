@@ -71,3 +71,26 @@ The raw dataset is the source of record and is not be modified during analysis. 
 
 The dataset contains property identifiers, zoning and neighborhood information, lot characteristics, building specifications, basement and garage attributes, condition and quality ratings, sale details, and the `SalePrice` target. 
 
+# PM03: Data Cleaning
+
+## Cleaning workflow
+
+Run the reusable preprocessing script from the project root:
+
+```powershell
+python src/data_preprocessing.py
+```
+
+This creates `data/cleaned/AmesHousing_cleaned.csv` and reports duplicate removal, missing-value treatment, and IQR outlier capping in the console.
+
+Cleaning rules:
+
+- Preserve the raw dataset; only the cleaned copy is modified.
+- Remove duplicate records.
+- Represent missing values for absent property features with `None` or `0`.
+- Fill remaining categorical missing values with the mode and remaining numeric missing values with the median.
+- Convert code-like and categorical fields to appropriate categorical/string types.
+- Cap continuous feature outliers using 1.5 * IQR bounds.
+- Preserve `SalePrice` and identifier columns without outlier transformations.
+
+

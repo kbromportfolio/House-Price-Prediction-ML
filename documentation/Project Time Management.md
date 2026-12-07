@@ -45,7 +45,7 @@
 
 - [x] PM01 Project Setup
 - [x] PM02 Data Collection
-- [ ] PM03 Data Cleaning
+- [] PM03 Data Cleaning
 - [ ] PM04 Exploratory Data Analysis
 - [ ] PM05 Feature Engineering
 - [ ] PM06 Model Development
