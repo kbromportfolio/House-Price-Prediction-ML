@@ -1,7 +1,7 @@
 # House Price Prediction
+# PM01: Project Setup
 
 ## Project objectives
-
 - Predict residential house sale prices using property attributes.
 - Build a reproducible data-cleaning, exploratory analysis, modeling, and evaluation workflow.
 - Compare appropriate regression models and select one that performs well on unseen houses.
@@ -50,4 +50,24 @@ Launch the notebooks with:
 ```powershell
 jupyter notebook
 ```
+
+# PM02: Data Collection
+
+## Dataset inventory
+
+- **Dataset:** Ames Housing
+- **Raw file:** `data/raw/AmesHousing.csv`
+- **Rows:** 2,930
+- **Columns:** 82
+- **Target:** `SalePrice`
+- **Duplicate rows:** 0
+- **Numerical columns:** 39
+- **Categorical columns:** 43
+- **Data dictionary:** `documentation/data_dictionary.csv`
+
+The raw dataset is the source of record and is not be modified during analysis. All cleaning, transformations and feature engineering outputs will be belong in `data/cleaned/`.
+
+## Data variables
+
+The dataset contains property identifiers, zoning and neighborhood information, lot characteristics, building specifications, basement and garage attributes, condition and quality ratings, sale details, and the `SalePrice` target. 
 

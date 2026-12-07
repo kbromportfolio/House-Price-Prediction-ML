@@ -44,7 +44,7 @@
 ## Progress Checklist
 
 - [x] PM01 Project Setup
-- [ ] PM02 Data Collection
+- [x] PM02 Data Collection
 - [ ] PM03 Data Cleaning
 - [ ] PM04 Exploratory Data Analysis
 - [ ] PM05 Feature Engineering
@@ -54,7 +54,7 @@
 - [ ] PM09 Documentation
 - [ ] PM10 Final Review and GitHub Publication
 
-**Overall progress:** 1 of 10 phases complete.
+**Overall progress:** 2 of 10 phases complete.
 
 ## Repository Structure
 
@@ -81,4 +81,4 @@
 - Use unseen test data for final model selection and reporting.
 - Record model limitations and document the project clearly.
 
-**Recommendation:** Allow 2-4 hours per week as a minimum. The three-week schedule may be extended to six weeks if needed; project quality and reproducibility are more important than speed.
+ 
