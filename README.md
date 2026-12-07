@@ -99,4 +99,20 @@ Run `notebooks/03_exploratory_analysis.ipynb` after PM03 to explore the cleaned 
 
 The notebook reports descriptive statistics and highlights associations only; it does not treat correlations as causal or use the analysis to make model-selection decisions.
 
+# PM05: Feature Engineering
+
+Run the feature-preparation step from the project root:
+
+```powershell
+python src/feature_engineering.py
+```
+
+The script splits `data/cleaned/AmesHousing_cleaned.csv` into reproducible 80/20 train/test sets and writes the model-ready files to `data/cleaned/model_ready/`:
+
+- `X_train.csv` and `X_test.csv` contain numeric features with numeric scaling and one-hot encoded categorical features.
+- `y_train.csv` and `y_test.csv` contain the separate `SalePrice` targets.
+- `preprocessor.joblib` stores the fitted training-only imputer, scaler, and encoder for consistent transformation of new records.
+- `feature_metadata.json` records split settings and output dimensions.
+
+The identifier columns `Order` and `PID` are excluded from predictors. `notebooks/04_model_development.ipynb` runs the same workflow and checks the resulting split dimensions and feature alignment.
 
