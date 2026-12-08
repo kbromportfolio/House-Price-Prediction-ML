@@ -133,4 +133,18 @@ The script:
 
 The `best_model.joblib` file is selected by the lowest held-out RMSE.
 
+# PM07: Model Evaluation
 
+Generate the final evaluation outputs from the project root:
+
+```powershell
+python src/predict.py
+```
+
+The script loads `models/best_model.joblib`, predicts the 586 held-out test rows, and writes:
+
+- `reports/actual_vs_predicted.csv` - actual prices, predicted prices, residuals, and absolute errors
+- `reports/figures/actual_vs_predicted.png` - actual-versus-predicted scatter plot
+- `reports/model_evaluation_summary.json` - selected-model metrics and residual summary
+
+The detailed interpretation and model comparison are in `reports/model_evaluation.md`.
