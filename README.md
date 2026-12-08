@@ -116,3 +116,21 @@ The script splits `data/cleaned/AmesHousing_cleaned.csv` into reproducible 80/20
 
 The identifier columns `Order` and `PID` are excluded from predictors. `notebooks/04_model_development.ipynb` runs the same workflow and checks the resulting split dimensions and feature alignment.
 
+ # PM06: Model Development
+
+Train the Linear Regression, Decision Tree, and Random Forest candidates from the project root:
+
+```powershell
+python src/train_model.py
+```
+
+The script:
+
+- Loads the model-ready 80/20 split with a fixed random seed.
+- Fits Linear Regression, Decision Tree, and Random Forest regressors.
+- Evaluates each model on the held-out test set using MAE, RMSE, and R-squared.
+- Saves `linear_regression.joblib`, `decision_tree.joblib`, `random_forest.joblib`, `best_model.joblib`, `model_comparison.csv`, and `model_metrics.json` in `models/`.
+
+The `best_model.joblib` file is selected by the lowest held-out RMSE.
+
+
