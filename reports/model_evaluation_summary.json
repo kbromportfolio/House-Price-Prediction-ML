@@ -7,6 +7,6 @@
   "mean_residual": 1626.434965870307,
   "median_absolute_error": 10220.919999999998,
   "max_absolute_error": 245679.36,
-  "actual_vs_predicted_chart": "c:/Users/gebre/Desktop/House-Price-Prediction-ML/reports/figures/actual_vs_predicted.png",
-  "actual_vs_predicted_data": "c:/Users/gebre/Desktop/House-Price-Prediction-ML/reports/actual_vs_predicted.csv"
+  "actual_vs_predicted_chart": "C:/Users/gebre/Desktop/House-Price-Prediction-ML/reports/figures/actual_vs_predicted.png",
+  "actual_vs_predicted_data": "C:/Users/gebre/Desktop/House-Price-Prediction-ML/reports/actual_vs_predicted.csv"
 }

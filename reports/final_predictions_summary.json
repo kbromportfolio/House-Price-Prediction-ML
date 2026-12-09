@@ -1,0 +1,9 @@
+{
+  "model": "random_forest",
+  "input_records": 586,
+  "output_records": 586,
+  "prediction_file": "C:/Users/gebre/Desktop/House-Price-Prediction-ML/reports/final_predictions.csv",
+  "mae": 15572.463703071673,
+  "rmse": 26329.48007712432,
+  "r2": 0.9135344712490922
+}

@@ -148,3 +148,18 @@ The script loads `models/best_model.joblib`, predicts the 586 held-out test rows
 - `reports/model_evaluation_summary.json` - selected-model metrics and residual summary
 
 The detailed interpretation and model comparison are in `reports/model_evaluation.md`.
+
+# PM08: Final Predictions   
+
+Generate prediction results for unseen property records with the selected model:
+
+```powershell
+python src/predict.py --input "path/to/unseen_properties.csv"
+```
+
+By default, the script uses the held-out model-ready test features and writes:
+
+- `reports/final_predictions.csv` - record number, identifiers when available, actual price when supplied, predicted price, residual, and absolute error
+- `reports/final_predictions_summary.json` - PM08 record count and optional held-out metrics
+
+The input may contain raw or cleaned Ames Housing records (including `SalePrice` when available), or model-ready feature columns. Raw/cleaned records are transformed using `data/cleaned/model_ready/preprocessor.joblib`; no retraining or target leakage occurs.
