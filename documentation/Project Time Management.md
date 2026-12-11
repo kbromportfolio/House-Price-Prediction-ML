@@ -45,16 +45,16 @@
 
 - [x] PM01 Project Setup
 - [x] PM02 Data Collection
-- [] PM03 Data Cleaning
-- [ ] PM04 Exploratory Data Analysis
-- [ ] PM05 Feature Engineering
-- [ ] PM06 Model Development
-- [ ] PM07 Model Evaluation
-- [ ] PM08 Final Predictions
-- [ ] PM09 Documentation
+- [x] PM03 Data Cleaning
+- [x] PM04 Exploratory Data Analysis
+- [x] PM05 Feature Engineering
+- [x] PM06 Model Development
+- [x] PM07 Model Evaluation
+- [x] PM08 Final Predictions
+- [x] PM09 Documentation
 - [ ] PM10 Final Review and GitHub Publication
 
-**Overall progress:** 2 of 10 phases complete.
+**Overall progress:** 9 of 10 phases complete. Final review and publication remain.
 
 ## Repository Structure
 

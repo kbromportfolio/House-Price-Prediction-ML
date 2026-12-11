@@ -163,3 +163,7 @@ By default, the script uses the held-out model-ready test features and writes:
 - `reports/final_predictions_summary.json` - PM08 record count and optional held-out metrics
 
 The input may contain raw or cleaned Ames Housing records (including `SalePrice` when available), or model-ready feature columns. Raw/cleaned records are transformed using `data/cleaned/model_ready/preprocessor.joblib`; no retraining or target leakage occurs.
+
+# PM09: Documentation
+
+Project documentation is complete, including setup instructions, model findings, limitations, and prediction usage.
