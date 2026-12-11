@@ -96,6 +96,6 @@ The objective is to minimise MAE and RMSE while achieving strong R-squared on th
 - The final model can predict a new house's sale price.
 - Results, assumptions and limitations are clearly reported.
 
-**Project status:** PM01-PM09 are complete. The Ames Housing dataset is prepared, candidate models are trained and compared, predictions are generated, and project documentation is complete. PM10 final review and GitHub publication remain.
+**Project status:** PM01-PM10 are complete. The Ames Housing dataset is prepared, candidate models are trained and compared, predictions are generated, documentation is complete, and the project is ready for GitHub publication.
 
 > Predicted prices are estimates for data analysis and portfolio demonstration; they are not formal property valuations.

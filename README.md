@@ -167,3 +167,7 @@ The input may contain raw or cleaned Ames Housing records (including `SalePrice`
 # PM09: Documentation
 
 Project documentation is complete, including setup instructions, model findings, limitations, and prediction usage.
+
+# PM10: Final Review & GitHub Publication
+
+Review and validate the complete workflow, confirm the model results and generated reports, capture project screenshots, and publish the repository as a completed portfolio project.
